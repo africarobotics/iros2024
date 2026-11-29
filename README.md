@@ -9,5 +9,5 @@
 - 1,056 lines added and 1,711 lines deleted.
 
 [GitHub Repository](https://github.com/africarobotics/iros2024) |
-[Contributor Statistics](https://github.com/africarobotics/iros2024/graphs/contributors) |
+[Contributor Statistics](https://github.com/africarobotics/iros2024/graphs/contributors?all=1) |
 [Commit History](https://github.com/africarobotics/iros2024/commits/gh-pages/)
